@@ -3,11 +3,7 @@ node_modules/
 .opencode/node_modules/
 
 # Secrets
-.env
-.env.*
 !.env.example
-**/.env
-**/.env.*
 !**/.env.example
 
 # Large binaries / models (over GitHub's 100 MB limit)
@@ -35,3 +31,4 @@ out/
 # OS
 .DS_Store
 Thumbs.db
+config.bat

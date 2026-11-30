@@ -34,6 +34,8 @@ sys.path.insert(0, str(SCRIPTS))
 import _contract  # noqa: E402  (the contract is the only source of tool names, schemas and argument mapping)
 import _common  # noqa: E402  (run_tool: the outer wall-clock ceiling on a dispatched tool)
 
+import utils.transport
+import utils.session
 _SPECS: Dict[str, Dict[str, Any]] = {}
 _SPECS_LOCK = threading.Lock()
 
